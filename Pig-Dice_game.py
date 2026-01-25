@@ -7,7 +7,7 @@ def roll_dice():
 while True:
     try:
         num_of_players = int(input("Number of players (2-4): "))
-        if 2 <= num_of_players <= 4:
+        if 2 <= num_of_players <= 4: #Change this number to switch the maximum player number
             break
         raise ValueError
     except ValueError:
